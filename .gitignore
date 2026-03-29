@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Generated CV files (personal data)
+cv-*.md
+cv-*.pdf
+data/
+sources/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor
+.vscode/
+.idea/
